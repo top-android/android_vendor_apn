@@ -1,11 +1,5 @@
 excludes:
 - match:
-    carrier: 沃3G手机上网 (China Unicom)
-    mcc: '460'
-    mnc: '01'
-    apn: 3gwap
-    type: default,supl
-- match:
     carrier: 'ctlte'
     mcc: '460'
     mnc: '11'
@@ -310,18 +304,6 @@ overrides:
     roaming_protocol: IPV4V6
     type: supl
 - match:
-    carrier: 沃3G连接互联网 (China Unicom)
-    carrier_id: '1436'
-    mcc: '460'
-    mnc: '01'
-    apn: 3gnet
-    type: default,supl
-    mvno_type: null
-    mvno_match_data: null
-  set:
-    protocol: IPV4V6
-    roaming_protocol: IPV4V6
-- match:
     carrier: 联通2GNET上网 (China Unicom)
     carrier_id: '1436'
     mcc: '460'
@@ -339,18 +321,6 @@ overrides:
     mcc: '460'
     mnc: '01'
     apn: uniwap
-    type: mms
-    mvno_type: null
-    mvno_match_data: null
-  set:
-    protocol: IPV4V6
-    roaming_protocol: IPV4V6
-- match:
-    carrier: 联通彩信 (China Unicom)
-    carrier_id: '1436'
-    mcc: '460'
-    mnc: '01'
-    apn: 3gwap
     type: mms
     mvno_type: null
     mvno_match_data: null
