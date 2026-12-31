@@ -1,3 +1,22 @@
+excludes:
+- match:
+    carrier: 沃3G手机上网 (China Unicom)
+    mcc: '460'
+    mnc: '01'
+    apn: 3gwap
+    type: default,supl
+- match:
+    carrier: 'ctlte'
+    mcc: '460'
+    mnc: '11'
+    apn: ctlte
+    type: 'cbs,default,supl,hipri,fota'
+- match:
+    carrier: CTWAP
+    mcc: '460'
+    mnc: '11'
+    apn: ctwap
+    type: mms
 overrides:
 - match:
     carrier: Orange MG MMS
@@ -98,6 +117,81 @@ overrides:
     mvno_type: spn
     mvno_match_data: BAIT
   set:
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+- match:
+    carrier: 沃3G连接互联网 (China Unicom)
+    carrier_id: '1436'
+    mcc: '460'
+    mnc: '01'
+    apn: 3gnet
+    type: default,supl
+    mvno_type: null
+    mvno_match_data: null
+  set:
+    type: default,ia,supl,xcap
+    roaming_protocol: IPV4V6
+    protocol: IPV4V6
+- match:
+    carrier: 联通彩信 (China Unicom)
+    carrier_id: '1436'
+    mcc: '460'
+    mnc: '01'
+    apn: 3gwap
+    type: mms
+    mvno_type: null
+    mvno_match_data: null
+  set:
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+- match:
+    carrier: CTNET
+    carrier_id: '2237'
+    mcc: '460'
+    mnc: '03'
+    apn: ctnet
+    type: cbs,default,hipri,fota
+    mvno_type: null
+    mvno_match_data: null
+  set:
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+- match:
+    carrier: CTWAP
+    carrier_id: '2237'
+    mcc: '460'
+    mnc: '03'
+    apn: ctwap
+    type: default,mms,supl,hipri,fota,cbs
+    mvno_type: null
+    mvno_match_data: null
+  set:
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+- match:
+    carrier: China Unicom 3G
+    carrier_id: '1436'
+    mcc: '460'
+    mnc: '09'
+    apn: 3gnet
+    type: default,supl
+    mvno_type: null
+    mvno_match_data: null
+  set:
+    type: default,ia,supl,xcap
+    roaming_protocol: IPV4V6
+    protocol: IPV4V6
+- match:
+    carrier: China Unicom wap
+    carrier_id: '1436'
+    mcc: '460'
+    mnc: '09'
+    apn: 3gwap
+    type: default,mms
+    mvno_type: null
+    mvno_match_data: null
+  set:
+    type: mms
     protocol: IPV4V6
     roaming_protocol: IPV4V6
 - match:
